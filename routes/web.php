@@ -15,4 +15,13 @@ Route::get('/', function () {
 
     echo '<br>';
     echo "Mi nombre es $name, tengo $age años y mido $height.";
+
+    echo "*****ESTRUCTURAS DE CONTROL******<br><br>";
+
+    if ($age >= 18){
+        echo 'eres mayor de edad';
+    } else {
+        echo 'eres menor de edad';
+    }
+
 });
