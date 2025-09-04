@@ -51,7 +51,15 @@ Route::get('/', function () {
 
      echo $productList["Camiseta"]["price"];
 
+         echo "<br><br>*****BUCLES******<br>";
 
+     for ($i = 0; $i < count($list); $i++){
+        echo $list[$i] ."<br>";
+     }
+
+     foreach($productList as $product){
+        echo $product["name"];
+     }
     
 });
 
