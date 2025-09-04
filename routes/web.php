@@ -7,6 +7,12 @@ Route::get('/contacto', function(){
     return view('form');
 });
 
+Route::get('/contacto/store', function(){
+    print_r($_GET);
+})->name('contacto.store');
+
+
+
 
 Route::get('/', function () {
     echo "*****VARIABLES Y TIPOS DE VARIABLES******<br><br>";

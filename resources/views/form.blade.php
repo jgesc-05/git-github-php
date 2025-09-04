@@ -107,7 +107,7 @@
     <h1 id="title-contacto">Contáctanos</h1>
     <p class="desc">Completa el formulario y te responderemos lo antes posible.</p>
 
-    <form action="#" method="post" novalidate>
+    <form action="{{ route('contacto.store') }}" method="GET" novalidate>
       <div class="field">
         <label for="nombre">Nombre</label>
         <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required autocomplete="name" />
