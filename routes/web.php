@@ -35,6 +35,24 @@ Route::get('/', function () {
     printUserWithCallback($name, $age, function () {
         echo "Función callback, saludos!<br>";
     });
+
+     echo "<br><br>*****LISTAS Y MAPAS******<br>";
+
+     $list = ["Juan", "Escobar", 19, true];
+
+     echo $list[1];
+
+     $productList =  [
+        "Camiseta" => [ "name" => "Camisa",
+            "price" => 20.5,
+            "stock" => 100,
+            "isActive" => true],
+     ];
+
+     echo $productList["Camiseta"]["price"];
+
+
+    
 });
 
 function printUserWithCallback(string $name, int $age, callable $callable)
